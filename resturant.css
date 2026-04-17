@@ -1,0 +1,428 @@
+*{
+
+    /*شال البادنغ و المارجن تبع الموقع*/
+    padding: 0;
+    margin: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/*start header*/
+header{
+    height: 100vh;
+    background-image: url(./Food-Lover-main/img/home_bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    position: relative;  /*مشان الطبقة اللي بدنل نحطها فوق الهيدر*/
+}
+
+#navbar img{
+    width: 80px;/*لصغر حجم اللوغو*/
+    margin-left: 100px; /*لسكون في مسافة بين اللوغو و الصفحة*/
+}
+#navbar{
+    display: flex;/*صارو الصورة و اللينكات جنب بعض*/
+    justify-content: space-between; /*ليصير اللوغو بأول الصفحة و اللينكات باخرها*/
+    align-items: center;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+#navbar ul{
+    display: flex;  /*ليصيرو اللينكات جنب بعض*/
+    margin-right: 100px;/*ليكون في مسافة بين اللينكات و الصفحة*/
+}
+
+#navbar ul li a{
+    padding: 15px 20px ;
+    color: white;
+    font-weight: 600;
+}
+
+#navbar ul li a:hover{
+    border-bottom: 2px solid yellowgreen;
+}
+
+
+header .content{
+    display: flex;
+    flex-direction: column;
+    /* لحط العناصر بنص الكونتينت رح نستخدم هالخاصيتين*/
+    justify-content: center;
+    align-items: center;
+    /*headerطولو 75 بالمية من طول الأب الليي هوة */
+    height: 75%;
+   
+}
+header .content h1{
+    font-size: 40px;
+    color: white;
+}
+
+header .content p{
+margin: 20px 0; /*h1لنفصل بينو و بين ال */
+color: wheat;
+}
+.primary-text{
+    color: yellow;
+}
+
+/*لنحط طبقة فوق ال header*/
+/*بدي الطبقة تجي فوق الاب تماما و تاخد نفس القياس*/
+header::before{
+    content:'';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width:100%;   /*من عرض الاب*/
+    height: 100%;  /*من طول الأب*/
+    background-color: rgb(0 0 0 /20%);/*بدي الطبقة سودة و خففلها الشفافية*/
+}
+
+header *{ /*بدي أعمل سيليكت لكل شي بالهيدر*/
+    z-index: 10;
+
+}
+
+/*btnالزر اللي كلاسو */
+.btn{ /* هدول الخضائص رح يتطبقو على كل اللينكات*/
+    display: inline-block;  /*ليحترم البادنغ من فوق و تحت*/
+    padding: 15px 30px ;
+    border:none ;
+    border-radius: 15px;
+}
+
+.btn-primary{
+    color: white;
+    border: 1px solid white;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover{
+    background-color: yellow;
+}
+/*end header*/
+
+.container{
+    max-width: 1100px;
+    margin: auto;
+}
+
+/*start about section*/
+#about{
+    height: 80vh; /*ليضل تحت فاضي*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+#about .title,
+#offers .title,
+#menu .title {
+    text-align: center;
+    margin-bottom:30px ;
+}
+#about .title h2,
+#offers .title h2,
+#menu .title h2,
+#gallery h2
+{
+    font-size: 40px;
+    margin-bottom: 20px; /* pو h2 لخلي مسافة بين ال */
+}
+#about .title p ,
+#menu .title p
+{
+    font-size: 14px;
+    color:grey;
+    font-weight: 600;
+}
+
+.about-content{
+    display: flex;
+    justify-content: space-between;
+}
+.about-content img{
+    width: 450px;/*لصغر حجم الصورة*/
+}
+.about-content p{
+
+    color: grey;
+    margin-right:10px; /*لخلي مسافة بينو و بين الصورة*/
+    font-weight: 500;
+    line-height: 1.6;/*لخلي مسافة بين الأسطر*/
+}
+.btn-secondary{
+    color: white;
+    background-color: #383848;
+    margin-top: 10px;
+}
+/*end about section*/
+
+/*offer start*/
+#offers{
+    height: 80vh;
+    /*لوسط المحتوى*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:url(./Food-Lover-main/img/offer-background.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#offers h2{
+    color: yellow;
+}
+
+#offers .title p{
+    color: white;
+    font-weight: 500;
+}
+.offers-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.offers-items img{
+    width: 200px;     /*لصغر حجم الصورة*/
+}
+
+.offers-items h3{
+    font-size: 25px;
+    margin: 15px 0;
+    color: white;
+}
+
+.offers-items p{
+    font-size: 14px;   /*صغرت الخط*/
+    padding: 0 20px;
+    font-weight: 300;
+    margin-bottom: 15px;
+    color: white;
+}
+.offers-items span{
+    font-size: 18px; /*كبرناها لنورجي المستخدم ان هاد السعر المعدل*/
+    font-weight: 600;
+    margin-left:5px ;/*لافصل بين السعر القديم و الجديد*/
+    color: yellow;
+}
+/*offer end*/
+
+/*menu start*/
+#menu{
+    background-color: white;
+    padding: 20px 0 ;
+}
+
+.menu-items{
+    display: flex; /*لخلي القائمتين جنب بعض*/
+    justify-content: center;
+    align-items: center;  
+}
+
+/*عم زبط كل الصور باللائحة اليمينية و اليسارية*/
+#menu .menu-items .menu-item img{
+    width:80px;
+    border-radius: 50%;
+    /*لافصل الصورة عن الكلام اللي جنبا*/
+    margin-right: 40px;
+}
+/*لخلي بكل أكلة الصورة جنب اسم الأكلة و مكوناتها*/
+.menu-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;   /*لان طلعو العناصر لازقين ببعض*/
+}
+
+#menu .menu-items .menu-item h3{
+    color: #383848;
+    border-bottom: 1px dashed #c2bdbd;
+    padding: 10px;  /*h3 لان البوردر لازق ب*/
+    position: relative;  /*span لحرك السبان */
+}
+
+#menu .menu-items .menu-item span{
+    position: absolute;
+    right: 10px;
+}
+
+#menu .menu-items .menu-item p{
+    margin-top: 10px; /*لنفصل بين البوردر و البرغراف*/
+}
+
+#menu .btn{
+    background-color: yellow;
+    color: white;
+    /*الزر اجى ع جنب لخليه بالنص*/
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+}
+#menu .btn:hover{
+    background-color: #383848;
+}
+/*menu end*/
+
+/*day time start*/
+#daytime{
+    background: url(./Food-Lover-main/img/daytime_bg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;/*ألنص و الصور الافتراضي ان يكونو عاليسار فأنا بدي حطن بالنص*/ 
+}
+
+#daytime .daytime-items {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height:40vh;
+}
+
+#daytime .daytime-items h3{
+    font-size: 32px; /*بدي كبرو*/
+    margin: 20px 0 10px;
+}
+
+#daytime .daytime-items p{
+    font-weight: 500;
+}
+
+/*day time end*/
+
+/*gallery start*/
+#gallery{
+    background: url(./Food-Lover-main//img/offer-background.jpg) center center/cover no-repeat;
+    padding: 60px 0 60px;
+}
+
+/*رح نصغر الصور لان حجمن كتير كبير*/
+#gallery .img-gallery img{
+    width: 280px;
+    height: 200px;
+    border-radius: 15px;
+    margin: 20px;/*لنفصل كل صورة عن اللي جنبا*/
+    opacity: 0.8;
+}
+
+#gallery .img-gallery img:hover{
+    opacity: 1;
+}
+
+
+
+#gallery h2{
+    color: white;
+    text-align: center;
+}
+
+#gallery .img-gallery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+/*gallery end*/
+
+/*contact start*/
+#contact{
+    background-color:white;
+    padding: 50px 0;
+}
+#contact .container{
+    max-width: 900px;
+}
+
+#contact .contact-content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+#contact .contact-content .contact-info{
+    /*بدي عرض الكونتكن انفو ياخد خمسين بالمية من الكونتاكت كونتينت*/
+    width: 50%;
+}
+
+#contact .contact-content .contact-info div{
+    margin: 30px 0; /*لنفصل كل ديف عن التاني*/
+    line-height: 1.7;
+}
+
+#contact .contact-content .contact-info h3{
+    font-size: 28px;
+    color: #383848;
+    margin-bottom: 10px;
+}
+
+#contact .contact-content .contact-info p{
+    color: grey;
+}
+
+
+
+
+
+
+
+
+
+
+
+form{
+    width: 50%;
+}
+
+form input,
+textarea{
+    display: block;   /*لخليهن تحت بعض*/
+
+    /*بدي عرضن ياخد مية بالمية من عرض الاب اللي الفورم*/
+    width: 100%;
+    padding: 20px 15px;
+    margin: 20px 0 ;
+    border: none;
+    background-color: #e3e2dd;
+}
+
+#contact .btn{
+    background-color: yellow;
+    color: white;
+}
+
+#contact .btn:hover{
+    background-color: #383848;
+    cursor: pointer;
+}
+/*contact end*/
+
+/*start footer*/
+#footer{
+    background-color: #383848;
+    text-align: center;
+    color: white;
+    padding: 15px 0;
+    font-size: 14px;
+}
+#footer a{
+    color: white;
+}
+/*end footer*/
+
